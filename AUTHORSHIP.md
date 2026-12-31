@@ -6,6 +6,10 @@
 
 Credit should reflect actual contributions. A title, membership status, funding contribution, or founding role does not automatically confer authorship on every project or publication.
 
+## Copyright and licensing
+
+Contributors retain copyright in their original work. MNC does not require a CLA or copyright assignment for ordinary contributions. Contributions are made available under the license stated for the destination repository or artifact; for original documentation in this repository, that is CC BY-SA 4.0.
+
 ## Technical artifacts
 
 Where practical, document contributors to:
