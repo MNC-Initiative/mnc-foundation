@@ -1,5 +1,7 @@
 # Code of Conduct
 
+[English](CODE_OF_CONDUCT.md) · [简体中文](CODE_OF_CONDUCT.zh-CN.md)
+
 ## Our commitment
 
 MNC Initiative aims to be a welcoming, constructive, and intellectually honest community for people interested in Minecraft computing and engineering.
