@@ -1,0 +1,62 @@
+name: Replication report / 独立复现报告
+description: Report an attempt to reproduce an existing design or result / 报告对已有设计或结果的复现
+title: "[Replication] "
+body:
+  - type: input
+    id: source
+    attributes:
+      label: Original work / 原始成果
+      description: Link the original project, paper, video, repository, or schematic. / 提供原始项目、论文、视频、仓库或蓝图链接。
+    validations:
+      required: true
+  - type: input
+    id: creator
+    attributes:
+      label: Original creator / 原作者
+    validations:
+      required: false
+  - type: input
+    id: version
+    attributes:
+      label: Minecraft edition and version / Minecraft 版本类型与版本号
+    validations:
+      required: true
+  - type: textarea
+    id: environment
+    attributes:
+      label: Replication environment / 复现环境
+      description: Vanilla/modded, server software, settings, and relevant hardware. / 原版或 Mod、服务端、设置及相关硬件。
+    validations:
+      required: true
+  - type: textarea
+    id: procedure
+    attributes:
+      label: Reproduction procedure / 复现步骤
+    validations:
+      required: true
+  - type: dropdown
+    id: outcome
+    attributes:
+      label: Outcome / 复现结果
+      options:
+        - Reproduced as described / 按描述成功复现
+        - Partially reproduced / 部分复现
+        - Not reproduced / 未能复现
+        - Version incompatible / 版本不兼容
+        - Inconclusive / 无法确定
+    validations:
+      required: true
+  - type: textarea
+    id: comparison
+    attributes:
+      label: Comparison with original claims / 与原始主张对比
+      description: Include matching and differing results, measurements, and likely causes. / 说明一致与不一致的结果、测量数据及可能原因。
+    validations:
+      required: true
+  - type: textarea
+    id: artifacts
+    attributes:
+      label: Evidence and artifacts / 证据与材料
+      description: Provide logs, screenshots, schematics, world files, or code where permitted. / 在许可允许的情况下提供日志、截图、蓝图、世界存档或代码。
+    validations:
+      required: false
