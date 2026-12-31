@@ -1,5 +1,7 @@
 # Attribution and Authorship Policy
 
+[English](AUTHORSHIP.md) · [简体中文](AUTHORSHIP.zh-CN.md)
+
 **Status:** Provisional policy. Adapted to the needs of an open technical research initiative.
 
 ## General principle
