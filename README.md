@@ -82,6 +82,9 @@ MNC Initiative is an independent community research project. It is not affiliate
 
 ## Repository map
 
+- [ORG_PROFILE_DRAFT.md](ORG_PROFILE_DRAFT.md) — copy-ready GitHub organization profile
+- [LABELS.md](LABELS.md) — suggested issue labels
+
 Chinese translations are available for the core documents: MANIFESTO.zh-CN.md, CHARTER.zh-CN.md, TAXONOMY.zh-CN.md, GOVERNANCE.zh-CN.md, CONTRIBUTING.zh-CN.md, CODE_OF_CONDUCT.zh-CN.md, AUTHORSHIP.zh-CN.md, ROADMAP.zh-CN.md, RELATED_WORK.zh-CN.md, LICENSE-DECISION.zh-CN.md, CONTRIBUTION_POLICY.zh-CN.md, and AI_CONTRIBUTION_POLICY.zh-CN.md.
 
 
