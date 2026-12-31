@@ -1,5 +1,7 @@
 # 如何为 MNC Initiative 做贡献
 
+[English](CONTRIBUTING.md) · **简体中文**
+
 感谢你对 MNC 的兴趣。我们欢迎建造者、红石工程师、程序员、研究者、技术 Minecraft 玩家、教育工作者和初学者。
 
 ## 贡献原则
