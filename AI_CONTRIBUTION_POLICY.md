@@ -1,5 +1,7 @@
 # AI-Assisted Contribution Policy
 
+[English](AI_CONTRIBUTION_POLICY.md) · [简体中文](AI_CONTRIBUTION_POLICY.zh-CN.md)
+
 MNC Initiative permits the use of AI tools in research, software development, documentation, translation, and engineering workflows.
 
 ## 1. Human accountability
