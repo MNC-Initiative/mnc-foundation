@@ -1,0 +1,73 @@
+name: Project showcase / 工程项目展示
+description: Share a Minecraft technical build, system, or engineering project / 展示 Minecraft 技术建造、系统或工程项目
+title: "[Showcase] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Share what you built, how it works, and what others can learn or reuse. A showcase does not need to claim academic novelty.
+        
+        分享你的作品、工作原理，以及其他人可以学习或复用的内容。作品展示不要求声称具有学术原创性。
+  - type: input
+    id: project
+    attributes:
+      label: Project name / 项目名称
+    validations:
+      required: true
+  - type: textarea
+    id: summary
+    attributes:
+      label: What does it do? / 项目功能
+      description: Describe the system and its purpose. / 介绍系统及其用途。
+    validations:
+      required: true
+  - type: dropdown
+    id: category
+    attributes:
+      label: Category / 项目类别
+      options:
+        - Redstone and logic / 红石与逻辑
+        - Computing system / 计算机系统
+        - Storage and logistics / 存储与物流
+        - Automation and factory / 自动化与工厂
+        - Mechanical and spatial systems / 机械与空间系统
+        - Communication and networks / 通信与网络
+        - Game mechanics / 游戏机制
+        - Software and tools / 软件与工具
+        - Other / 其他
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Minecraft edition and version / Minecraft 版本类型与版本号
+    validations:
+      required: true
+  - type: textarea
+    id: mechanics
+    attributes:
+      label: Key mechanics and design / 核心机制与设计
+      description: Explain important mechanics, architecture, or construction ideas. / 说明关键机制、体系结构或建造思路。
+    validations:
+      required: true
+  - type: textarea
+    id: artifacts
+    attributes:
+      label: Demonstration and files / 演示与文件
+      description: Add video, screenshots, schematic, world download, source code, or documentation links. Only share material you have permission to distribute. / 添加视频、截图、蓝图、世界存档、源码或文档链接。仅分享你有权分发的材料。
+    validations:
+      required: false
+  - type: textarea
+    id: lessons
+    attributes:
+      label: Technical highlights and lessons / 技术亮点与经验
+      description: What was difficult, novel to you, reusable, or worth discussing? / 哪些部分有难度、值得复用或值得讨论？
+    validations:
+      required: false
+  - type: checkboxes
+    id: declarations
+    attributes:
+      label: Declarations / 声明
+      options:
+        - label: I credit original creators and have permission to share linked materials. / 我会尊重原创者署名，并有权分享所链接的材料。
+          required: true
