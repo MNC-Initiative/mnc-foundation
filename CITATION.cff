@@ -2,6 +2,7 @@ cff-version: 1.2.0
 message: "If you use or refer to this repository, please cite the MNC Initiative and the specific version you consulted."
 title: "MNC Initiative: Minecraft-Native Computing Foundation"
 type: software
+license: CC-BY-SA-4.0
 repository-code: "https://github.com/MNC-Initiative/mnc-foundation"
 authors:
   - name: "MNC Initiative"
