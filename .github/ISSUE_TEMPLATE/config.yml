@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Contribution guide / 贡献指南
+    url: https://github.com/MNC-Initiative/mnc-foundation/blob/main/CONTRIBUTING.md
+    about: Read how to contribute before opening an issue / 提交前请先阅读贡献指南。
+  - name: Research taxonomy / 研究分类
+    url: https://github.com/MNC-Initiative/mnc-foundation/blob/main/TAXONOMY.md
+    about: Review MNC research areas and evidence levels / 查看研究方向与证据等级。
