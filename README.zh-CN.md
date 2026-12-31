@@ -4,8 +4,6 @@
 
 **Minecraft-Native Computing｜一个独立、开放的研究计划**
 
-[English](README.md) · **简体中文**
-
 MNC Initiative 探索如何利用 Minecraft 自身的游戏机制构建计算、信息处理与工程系统，并研究：如果不只是把传统计算机搬进游戏，而是从计算基底本身出发设计，能够形成哪些计算模型、算法与体系结构？
 
 > **项目状态：** 早期研究计划。本文档中的定义、范围、治理安排和技术分类均为工作草案，欢迎社区讨论与修订。
@@ -78,6 +76,13 @@ MNC Initiative 是独立的社区研究计划，与 Mojang Studios 或 Microsoft
 - [AI_CONTRIBUTION_POLICY.zh-CN.md](AI_CONTRIBUTION_POLICY.zh-CN.md) — AI 辅助贡献规则
 - [DCO](DCO) — 未来启用 DCO 的软件仓库使用的官方 DCO 1.1 文本
 
+## 许可证与贡献政策
+
+- [LICENSE](LICENSE) 和 [LICENSE-DECISION.zh-CN.md](LICENSE-DECISION.zh-CN.md) — CC BY-SA 4.0 范围与排除项
+- [CONTRIBUTION_POLICY.zh-CN.md](CONTRIBUTION_POLICY.zh-CN.md) — No-CLA 与贡献者权利
+- [AI_CONTRIBUTION_POLICY.zh-CN.md](AI_CONTRIBUTION_POLICY.zh-CN.md) — AI 辅助贡献规则
+- [DCO](DCO) — 未来启用 DCO 的软件仓库使用的官方 DCO 1.1 文本
+
 ## 仓库导航
 
 - [MANIFESTO.md](MANIFESTO.md) — 研究宣言与原则
@@ -86,8 +91,8 @@ MNC Initiative 是独立的社区研究计划，与 Mojang Studios 或 Microsoft
 - [RELATED_WORK.md](RELATED_WORK.md) — 前人研究与参考资料
 - [ROADMAP.md](ROADMAP.md) — 初步发展路线
 - [GOVERNANCE.md](GOVERNANCE.md) — 角色与决策机制
-- [CONTRIBUTING.md](CONTRIBUTING.md) — 参与和贡献方式
-- [AUTHORSHIP.md](AUTHORSHIP.md) — 署名与贡献归属原则
+- [CONTRIBUTING.zh-CN.md](CONTRIBUTING.zh-CN.md) — 参与和贡献方式
+- [AUTHORSHIP.zh-CN.md](AUTHORSHIP.zh-CN.md) — 署名与贡献归属原则
 - [CODE_OF_CONDUCT.zh-CN.md](CODE_OF_CONDUCT.zh-CN.md) — 社区行为规范
 - [CONTRIBUTING.zh-CN.md](CONTRIBUTING.zh-CN.md) — 贡献指南
 - [CHARTER.zh-CN.md](CHARTER.zh-CN.md) — 创立章程
@@ -97,7 +102,12 @@ MNC Initiative 是独立的社区研究计划，与 Mojang Studios 或 Microsoft
 - [AUTHORSHIP.zh-CN.md](AUTHORSHIP.zh-CN.md) — 署名政策
 - [ROADMAP.zh-CN.md](ROADMAP.zh-CN.md) — 发展路线
 - [RELATED_WORK.zh-CN.md](RELATED_WORK.zh-CN.md) — 前人研究目录
-- [LICENSE-DECISION.md](LICENSE-DECISION.md) — 授权决策事项
+- [MANIFESTO.zh-CN.md](MANIFESTO.zh-CN.md) — 研究宣言
+- [CHARTER.zh-CN.md](CHARTER.zh-CN.md) — 创立章程
+- [TAXONOMY.zh-CN.md](TAXONOMY.zh-CN.md) — 研究分类
+- [GOVERNANCE.zh-CN.md](GOVERNANCE.zh-CN.md) — 组织治理
+- [ROADMAP.zh-CN.md](ROADMAP.zh-CN.md) — 发展路线
+- [RELATED_WORK.zh-CN.md](RELATED_WORK.zh-CN.md) — 前人研究目录
 
 ---
 
