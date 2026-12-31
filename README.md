@@ -1,5 +1,7 @@
 # MNC Initiative
 
+[English](README.md) · [简体中文](README.zh-CN.md)
+
 **Minecraft-Native Computing — an independent, open research initiative**
 
 MNC Initiative explores how computation, information processing, and engineered systems can be built from the native mechanics of Minecraft—and what can be learned by designing for a computational substrate rather than simply porting conventional computers into a game.
