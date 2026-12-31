@@ -1,5 +1,7 @@
 # MNC Initiative 宣言
 
+[English](MANIFESTO.md) · **简体中文**
+
 ## 将 Minecraft 视为计算基底
 
 Minecraft 通常被视为玩家建造机器的游戏。MNC Initiative 提出一种补充视角：Minecraft 也是一个由规则支配的计算环境，包含状态、信号、事件、空间关系、存储机制和执行约束。
