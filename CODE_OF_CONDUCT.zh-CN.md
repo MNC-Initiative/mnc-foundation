@@ -1,5 +1,7 @@
 # 社区行为规范
 
+[English](CODE_OF_CONDUCT.md) · **简体中文**
+
 ## 我们的承诺
 
 MNC Initiative 希望成为一个友善、建设性且重视学术诚信的社区，欢迎所有对 Minecraft 计算与工程感兴趣的人。
