@@ -1,0 +1,93 @@
+name: Research proposal / 研究提案
+description: Propose a new MNC research question or project / 提出新的 MNC 研究问题或项目
+title: "[Research] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for proposing research. Please distinguish hypotheses from verified results.
+        
+        感谢提交研究提案。请明确区分研究假设与已验证结果。
+  - type: input
+    id: summary
+    attributes:
+      label: Short summary / 简要概述
+      description: What do you want to investigate? / 你希望研究什么？
+      placeholder: A concise one-sentence summary
+    validations:
+      required: true
+  - type: dropdown
+    id: domain
+    attributes:
+      label: Research area / 研究方向
+      options:
+        - Signal and logic computing / 信号与逻辑计算
+        - State and memory computing / 状态与存储计算
+        - Event computing / 事件计算
+        - Spatial and mechanical computing / 空间与机械计算
+        - Communication and distributed systems / 通信与分布式系统
+        - Computing architecture and EDA / 计算机体系结构与 EDA
+        - Native algorithms and AI / 原生算法与 AI
+        - Automation and applied systems / 自动化与应用系统
+        - Other / 其他
+    validations:
+      required: true
+  - type: dropdown
+    id: approach
+    attributes:
+      label: Approach classification / 工作方法分类
+      description: Select the closest current approach; it may change during research. / 选择当前最接近的类型，研究过程中可以调整。
+      options:
+        - T1 - Direct port / 直接移植
+        - T2 - Substrate adaptation / 计算基底适配
+        - T3 - Native algorithm / 原生算法
+        - T4 - Paradigm discovery / 范式发现
+        - Not sure yet / 暂不确定
+    validations:
+      required: true
+  - type: textarea
+    id: question
+    attributes:
+      label: Research question / 研究问题
+      description: State a specific question that can be investigated. / 提出一个可以验证的具体问题。
+      placeholder: What is unknown, and why does it matter?
+    validations:
+      required: true
+  - type: textarea
+    id: background
+    attributes:
+      label: Background and related work / 背景与相关工作
+      description: Link prior projects, papers, videos, repositories, or designs. / 提供相关项目、论文、视频、仓库或设计链接。
+    validations:
+      required: false
+  - type: textarea
+    id: method
+    attributes:
+      label: Proposed method / 计划方法
+      description: Explain the model, build, simulation, or experiment you plan to use. / 说明计划采用的模型、建造、模拟或实验方法。
+    validations:
+      required: true
+  - type: textarea
+    id: environment
+    attributes:
+      label: Target environment / 目标环境
+      description: Edition, version, vanilla/modded, server software, and relevant settings. / 版本类型、版本号、原版或 Mod、服务端软件及相关设置。
+      placeholder: Java Edition, version..., vanilla/modded...
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Expected evidence and deliverables / 预期证据与交付物
+      description: Tests, schematics, world files, code, metrics, or documentation. / 测试、蓝图、世界存档、代码、指标或文档。
+    validations:
+      required: false
+  - type: checkboxes
+    id: declarations
+    attributes:
+      label: Declarations / 声明
+      options:
+        - label: I have checked for relevant prior work and will credit original creators. / 我已检查相关前人工作，并会尊重原创者署名。
+          required: true
+        - label: I will distinguish hypotheses, simulations, and in-game verified results. / 我会区分假设、软件模拟与游戏内验证结果。
+          required: true
