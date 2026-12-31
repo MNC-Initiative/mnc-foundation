@@ -72,6 +72,7 @@ MNC Initiative is an independent community research project. It is not affiliate
 ## Policies and contribution
 
 - [LICENSE](LICENSE) and [LICENSE-DECISION.md](LICENSE-DECISION.md) — CC BY-SA 4.0 scope and exclusions
+- [LICENSE.zh-CN.md](LICENSE.zh-CN.md) — Chinese license summary
 - [CONTRIBUTION_POLICY.md](CONTRIBUTION_POLICY.md) — No-CLA and contributor rights
 - [AI_CONTRIBUTION_POLICY.md](AI_CONTRIBUTION_POLICY.md) — AI-assisted contributions
 - [DCO](DCO) — official DCO 1.1 text for future DCO-enabled software repositories
