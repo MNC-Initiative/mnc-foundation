@@ -69,6 +69,13 @@ Project-specific performance claims should be treated as project-reported until 
 
 MNC Initiative is an independent community research project. It is not affiliated with, endorsed by, or sponsored by Mojang Studios or Microsoft. Minecraft is a trademark of Microsoft Corporation. Any use of the Minecraft name is descriptive and does not imply official affiliation.
 
+## Policies and contribution
+
+- [LICENSE](LICENSE) and [LICENSE-DECISION.md](LICENSE-DECISION.md) — CC BY-SA 4.0 scope and exclusions
+- [CONTRIBUTION_POLICY.md](CONTRIBUTION_POLICY.md) — No-CLA and contributor rights
+- [AI_CONTRIBUTION_POLICY.md](AI_CONTRIBUTION_POLICY.md) — AI-assisted contributions
+- [DCO](DCO) — official DCO 1.1 text for future DCO-enabled software repositories
+
 ## Repository map
 
 - [MANIFESTO.md](MANIFESTO.md) — purpose and principles
@@ -80,6 +87,9 @@ MNC Initiative is an independent community research project. It is not affiliate
 - [CONTRIBUTING.md](CONTRIBUTING.md) — how to participate
 - [AUTHORSHIP.md](AUTHORSHIP.md) — attribution and authorship principles
 - [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md) — community expectations
+- [CONTRIBUTION_POLICY.md](CONTRIBUTION_POLICY.md) — contributor rights and No-CLA policy
+- [AI_CONTRIBUTION_POLICY.md](AI_CONTRIBUTION_POLICY.md) — AI contribution rules
+- [LICENSE-DECISION.md](LICENSE-DECISION.md) — licensing scope and exclusions
 - [LICENSE-DECISION.md](LICENSE-DECISION.md) — licensing decisions
 
 ---
