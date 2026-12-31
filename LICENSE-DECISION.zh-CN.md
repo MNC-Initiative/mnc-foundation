@@ -4,7 +4,7 @@
 
 ## 1. 文档许可证
 
-除非文件或章节另有说明，本仓库中的原创文档和文字采用 **Creative Commons Attribution-ShareAlike 4.0 International（CC BY-SA 4.0）**。
+除非文件或章节另有说明，本仓库中由各权利人原创并有权授权的文档和文字，采用 **Creative Commons Attribution-ShareAlike 4.0 International（CC BY-SA 4.0）**。这不会将版权转让给 MNC。
 
 - 通俗说明：https://creativecommons.org/licenses/by-sa/4.0/
 - 完整法律文本：https://creativecommons.org/licenses/by-sa/4.0/legalcode
@@ -32,13 +32,14 @@ CC BY-SA 声明不适用于：
 - 本仓库引用、链接或提及的第三方作品；
 - Minecraft 游戏文件、纹理、声音、资产、商标或其他 Mojang/Microsoft 材料；
 - 明确标注采用其他许可证的贡献；
+- DCO 文件，该文件依据其自身条款原样转载；
 - 仓库贡献者无权授权的材料。
 
 第三方材料仍受其原始许可证或适用法律例外约束。
 
 ## 5. No-CLA 与贡献者所有权
 
-MNC 不要求普通贡献者签署 CLA 或转让版权。贡献者保留原创作品版权，并按照目标仓库或成果指定的许可证提交贡献。
+MNC 不要求普通贡献者签署 CLA 或转让版权。每位贡献者保留原创作品版权，并仅授权自己有权授权的部分。组织不主张对所有贡献拥有整体所有权。
 
 未经相关权利人许可，MNC 不会将个人贡献重新授权为其他条款。
 
