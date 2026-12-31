@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use or refer to this repository, please cite the MNC Initiative and the specific version you consulted."
+title: "MNC Initiative: Minecraft-Native Computing Foundation"
+type: software
+repository-code: "https://github.com/MNC-Initiative/mnc-foundation"
+authors:
+  - name: "MNC Initiative"
+    affiliation: "Independent open research initiative"
+abstract: "Foundational documents and research taxonomy for an independent initiative exploring computation and engineered systems based on Minecraft mechanics."
+keywords:
+  - Minecraft
+  - unconventional computing
+  - computational substrate
+  - redstone
+  - computer architecture
+  - open research
