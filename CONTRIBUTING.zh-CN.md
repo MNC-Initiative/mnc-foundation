@@ -6,6 +6,9 @@
 
 ## 贡献原则
 
+正式的 No-CLA、授权和贡献者权利政策见 [CONTRIBUTION_POLICY.zh-CN.md](CONTRIBUTION_POLICY.zh-CN.md)；AI 辅助工作见 [AI_CONTRIBUTION_POLICY.zh-CN.md](AI_CONTRIBUTION_POLICY.zh-CN.md)。
+
+
 - **No-CLA：** MNC 不要求普通贡献者签署贡献者许可协议（CLA）或转让版权。
 - **贡献者保留版权：** 你保留原创贡献的所有权；提交时按照目标仓库或成果声明的许可证提供非独占授权。
 - **当前仓库：** mnc-foundation 中的原创文档采用 CC BY-SA 4.0，具体排除项见 LICENSE。
