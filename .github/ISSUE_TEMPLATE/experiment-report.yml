@@ -1,0 +1,78 @@
+name: Experiment report / 实验报告
+description: Record a reproducible MNC experiment and its results / 记录可复现的 MNC 实验及结果
+title: "[Experiment] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Report measured results only. If a value is estimated or simulated, label it clearly.
+        
+        仅报告实际测量结果。估算值或模拟值必须明确标注。
+  - type: input
+    id: project
+    attributes:
+      label: Project or system / 项目或系统
+      placeholder: Name and short description
+    validations:
+      required: true
+  - type: input
+    id: question
+    attributes:
+      label: Experiment question / 实验问题
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Minecraft edition and exact version / Minecraft 版本类型与准确版本号
+      placeholder: Java Edition 1.xx.x
+    validations:
+      required: true
+  - type: textarea
+    id: environment
+    attributes:
+      label: Environment / 环境
+      description: Vanilla or modded, server software, mods/plugins, settings, hardware, simulation distance. / 原版或 Mod、服务端软件、插件、设置、硬件、模拟距离。
+    validations:
+      required: true
+  - type: textarea
+    id: method
+    attributes:
+      label: Method and procedure / 方法与流程
+      description: Include build configuration, input conditions, reset procedure, and measurement boundaries. / 包括结构配置、输入条件、重置流程和测量边界。
+    validations:
+      required: true
+  - type: textarea
+    id: tests
+    attributes:
+      label: Test vectors and coverage / 测试向量与覆盖范围
+      description: State exhaustive/random tests, sample count, seeds, expected outputs, and failures. / 说明全穷举或随机测试、样本数量、随机种子、预期输出和失败情况。
+    validations:
+      required: true
+  - type: textarea
+    id: metrics
+    attributes:
+      label: Measurements / 测量数据
+      description: Report only applicable metrics and define how each was measured. / 只填写适用指标，并说明测量方式。
+      placeholder: Footprint X×Z×Y; occupied area; block count; latency in game ticks; throughput; accuracy; TPS/MSPT; reliability.
+    validations:
+      required: true
+  - type: textarea
+    id: results
+    attributes:
+      label: Results and interpretation / 结果与解释
+    validations:
+      required: true
+  - type: textarea
+    id: limitations
+    attributes:
+      label: Limitations and failure cases / 局限与失败情况
+    validations:
+      required: false
+  - type: textarea
+    id: artifacts
+    attributes:
+      label: Reproduction artifacts / 复现材料
+      description: Links to world download, schematic, source code, logs, video, and test scripts. Confirm you have permission to share them. / 世界存档、蓝图、源码、日志、视频和测试脚本链接，并确认有权分享。
+    validations:
+      required: false
