@@ -1,5 +1,7 @@
 # AI 辅助贡献政策
 
+[English](AI_CONTRIBUTION_POLICY.md) · **简体中文**
+
 MNC Initiative 允许在研究、软件开发、文档、翻译和工程工作流中使用 AI 工具。
 
 ## 1. 人类责任
