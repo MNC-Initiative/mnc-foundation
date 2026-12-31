@@ -75,6 +75,8 @@ MNC Initiative 是独立的社区研究计划，与 Mojang Studios 或 Microsoft
 - [LICENSE-DECISION.zh-CN.md](LICENSE-DECISION.zh-CN.md) — 授权范围与排除项
 - [CONTRIBUTION_POLICY.zh-CN.md](CONTRIBUTION_POLICY.zh-CN.md) — No-CLA 与贡献者权利
 - [AI_CONTRIBUTION_POLICY.zh-CN.md](AI_CONTRIBUTION_POLICY.zh-CN.md) — AI 辅助贡献规则
+- [docs/templates/EXPERIMENT_REPORT_TEMPLATE.zh-CN.md](docs/templates/EXPERIMENT_REPORT_TEMPLATE.zh-CN.md) — 实验报告模板
+- [docs/templates/RESEARCH_PROPOSAL_TEMPLATE.zh-CN.md](docs/templates/RESEARCH_PROPOSAL_TEMPLATE.zh-CN.md) — 研究提案模板
 - [DCO](DCO) — 未来启用 DCO 的软件仓库使用的官方 DCO 1.1 文本
 
 ## 许可证与贡献政策
