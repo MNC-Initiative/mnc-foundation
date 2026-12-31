@@ -1,5 +1,7 @@
 # MNC Research Taxonomy
 
+[English](TAXONOMY.md) · [简体中文](TAXONOMY.zh-CN.md)
+
 **Status:** Working taxonomy v0.1. This is a proposed classification for the initiative, not an established academic standard.
 
 ## 1. Research domains
