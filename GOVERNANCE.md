@@ -1,5 +1,7 @@
 # Governance
 
+[English](GOVERNANCE.md) · [简体中文](GOVERNANCE.zh-CN.md)
+
 **Status:** Provisional governance notes for the founding phase.
 
 ## Founding phase
