@@ -1,5 +1,7 @@
 # Related Work — Starter Catalogue
 
+[English](RELATED_WORK.md) · [简体中文](RELATED_WORK.zh-CN.md)
+
 **Purpose:** Record relevant prior work so MNC can build on it accurately and credit original creators.
 
 **Status:** Starter list, not a systematic literature review. Entries should be checked against original sources before being cited in formal publications. Descriptions below are deliberately brief; project metrics and priority claims are not repeated unless independently documented.
