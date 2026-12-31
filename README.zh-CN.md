@@ -88,6 +88,9 @@ MNC Initiative 是独立的社区研究计划，与 Mojang Studios 或 Microsoft
 
 ## 仓库导航
 
+- [ORG_PROFILE_DRAFT.md](ORG_PROFILE_DRAFT.md) — GitHub 组织主页文案草案
+- [LABELS.md](LABELS.md) — 建议使用的 Issue 标签
+
 - [MANIFESTO.md](MANIFESTO.md) — 研究宣言与原则
 - [CHARTER.md](CHARTER.md) — 创立章程（草案）
 - [TAXONOMY.md](TAXONOMY.md) — 研究方向与 T1–T4 分类
