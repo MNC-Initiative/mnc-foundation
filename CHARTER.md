@@ -74,9 +74,11 @@ Performance reports should state relevant version, server software, settings, TP
 
 ## 8. Intellectual property and licensing
 
-The initiative will use explicit licenses for code, documentation, data, and schematics where appropriate. Until a license is added to a repository or artifact, contributors and users must not assume that all content is freely reusable beyond the permissions provided by the hosting platform.
+Original documentation in this repository is licensed under CC BY-SA 4.0, subject to the scope and exclusions in LICENSE and LICENSE-DECISION.md.
 
-Contributors must only submit material they have the right to share and must identify third-party assets and dependencies.
+MNC does not require a CLA or copyright assignment for ordinary contributions. Contributors retain copyright in their original work and submit contributions under the license identified for the destination repository or artifact. MNC will not relicense a contribution under different terms without permission from the relevant rights holder.
+
+Software, schematics, world files, datasets, and third-party material require explicit licensing appropriate to each artifact. Contributors must only submit material they have the right to share and must identify third-party assets and dependencies.
 
 ## 9. Independence
 
