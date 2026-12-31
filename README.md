@@ -78,6 +78,9 @@ MNC Initiative is an independent community research project. It is not affiliate
 
 ## Repository map
 
+Chinese translations are available for the core documents: MANIFESTO.zh-CN.md, CHARTER.zh-CN.md, TAXONOMY.zh-CN.md, GOVERNANCE.zh-CN.md, CONTRIBUTING.zh-CN.md, CODE_OF_CONDUCT.zh-CN.md, AUTHORSHIP.zh-CN.md, ROADMAP.zh-CN.md, RELATED_WORK.zh-CN.md, LICENSE-DECISION.zh-CN.md, CONTRIBUTION_POLICY.zh-CN.md, and AI_CONTRIBUTION_POLICY.zh-CN.md.
+
+
 - [MANIFESTO.md](MANIFESTO.md) — purpose and principles
 - [CHARTER.md](CHARTER.md) — provisional governance
 - [TAXONOMY.md](TAXONOMY.md) — research areas and T1–T4 classification
@@ -90,7 +93,7 @@ MNC Initiative is an independent community research project. It is not affiliate
 - [CONTRIBUTION_POLICY.md](CONTRIBUTION_POLICY.md) — contributor rights and No-CLA policy
 - [AI_CONTRIBUTION_POLICY.md](AI_CONTRIBUTION_POLICY.md) — AI contribution rules
 - [LICENSE-DECISION.md](LICENSE-DECISION.md) — licensing scope and exclusions
-- [LICENSE-DECISION.md](LICENSE-DECISION.md) — licensing decisions
+- [LICENSE](LICENSE) — CC BY-SA 4.0 notice
 
 ---
 
