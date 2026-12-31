@@ -1,5 +1,7 @@
 # MNC Initiative
 
+[English](README.md) · **简体中文**
+
 **Minecraft-Native Computing｜一个独立、开放的研究计划**
 
 [English](README.md) · **简体中文**
@@ -69,6 +71,13 @@ MNC 关注通过 Minecraft 机制对信息进行处理、存储、传输、调�
 
 MNC Initiative 是独立的社区研究计划，与 Mojang Studios 或 Microsoft 没有隶属、认可或赞助关系。Minecraft 是 Microsoft Corporation 的商标。本文对 Minecraft 的提及仅用于描述研究环境，不表示官方关联或认可。
 
+## 许可证与贡献政策
+
+- [LICENSE](LICENSE) 和 [LICENSE-DECISION.zh-CN.md](LICENSE-DECISION.zh-CN.md) — CC BY-SA 4.0 范围与排除项
+- [CONTRIBUTION_POLICY.zh-CN.md](CONTRIBUTION_POLICY.zh-CN.md) — No-CLA 与贡献者权利
+- [AI_CONTRIBUTION_POLICY.zh-CN.md](AI_CONTRIBUTION_POLICY.zh-CN.md) — AI 辅助贡献规则
+- [DCO](DCO) — 未来启用 DCO 的软件仓库使用的官方 DCO 1.1 文本
+
 ## 仓库导航
 
 - [MANIFESTO.md](MANIFESTO.md) — 研究宣言与原则
@@ -79,7 +88,15 @@ MNC Initiative 是独立的社区研究计划，与 Mojang Studios 或 Microsoft
 - [GOVERNANCE.md](GOVERNANCE.md) — 角色与决策机制
 - [CONTRIBUTING.md](CONTRIBUTING.md) — 参与和贡献方式
 - [AUTHORSHIP.md](AUTHORSHIP.md) — 署名与贡献归属原则
-- [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md) — 社区行为规范
+- [CODE_OF_CONDUCT.zh-CN.md](CODE_OF_CONDUCT.zh-CN.md) — 社区行为规范
+- [CONTRIBUTING.zh-CN.md](CONTRIBUTING.zh-CN.md) — 贡献指南
+- [CHARTER.zh-CN.md](CHARTER.zh-CN.md) — 创立章程
+- [MANIFESTO.zh-CN.md](MANIFESTO.zh-CN.md) — 研究宣言
+- [TAXONOMY.zh-CN.md](TAXONOMY.zh-CN.md) — 研究分类
+- [GOVERNANCE.zh-CN.md](GOVERNANCE.zh-CN.md) — 组织治理
+- [AUTHORSHIP.zh-CN.md](AUTHORSHIP.zh-CN.md) — 署名政策
+- [ROADMAP.zh-CN.md](ROADMAP.zh-CN.md) — 发展路线
+- [RELATED_WORK.zh-CN.md](RELATED_WORK.zh-CN.md) — 前人研究目录
 - [LICENSE-DECISION.md](LICENSE-DECISION.md) — 授权决策事项
 
 ---
