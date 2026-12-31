@@ -1,5 +1,7 @@
 # MNC Initiative Roadmap
 
+[English](ROADMAP.md) · [简体中文](ROADMAP.zh-CN.md)
+
 **Status:** Initial planning document v0.1. Dates and targets are provisional.
 
 ## Phase 0 — Establish the foundation
