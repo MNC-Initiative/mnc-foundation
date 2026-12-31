@@ -1,5 +1,7 @@
 # MNC Initiative Manifesto
 
+[English](MANIFESTO.md) · [简体中文](MANIFESTO.zh-CN.md)
+
 ## Minecraft as a computational substrate
 
 Minecraft is usually treated as a game in which players build machines. MNC Initiative takes a complementary view: Minecraft is also a rule-governed computational environment with state, signals, events, spatial relationships, storage mechanisms, and execution constraints.
