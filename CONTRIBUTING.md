@@ -1,5 +1,7 @@
 # Contributing to MNC Initiative
 
+[English](CONTRIBUTING.md) · [简体中文](CONTRIBUTING.zh-CN.md)
+
 Thank you for your interest in contributing. MNC welcomes builders, redstone engineers, programmers, researchers, technical Minecraft players, educators, and newcomers.
 
 ## Contribution principles
