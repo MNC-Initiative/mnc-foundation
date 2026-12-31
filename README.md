@@ -84,9 +84,3 @@ MNC Initiative is an independent community research project. It is not affiliate
 ---
 
 *The initiative is young. Its scope and standards should be improved through evidence, transparent discussion, and contributions from the wider technical Minecraft community.*
-
-## 中文简介
-
-MNC Initiative 是一个独立、开放的研究计划，探索如何利用 Minecraft 原生机制实现计算、信息处理与工程系统。研究范围不局限于神经网络，也包括信号与逻辑、存储、事件、空间与机械计算、通信、计算机体系结构、EDA、自动化和应用系统。
-
-本项目目前处于早期建设阶段。文档中的定义、分类和治理安排均为征求意见的初稿，并不代表正式学术组织或标准机构。
