@@ -1,5 +1,7 @@
 # Contribution Policy
 
+[English](CONTRIBUTION_POLICY.md) · [简体中文](CONTRIBUTION_POLICY.zh-CN.md)
+
 **Policy status:** Adopted for the MNC foundation repository, subject to review.
 
 ## 1. No CLA
