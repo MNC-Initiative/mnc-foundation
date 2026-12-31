@@ -1,5 +1,7 @@
 # MNC Initiative — Founding Charter (Draft v0.1)
 
+[English](CHARTER.md) · [简体中文](CHARTER.zh-CN.md)
+
 **Status:** Provisional founding document. Open for community review.
 
 ## 1. Name and identity
