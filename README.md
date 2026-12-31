@@ -75,6 +75,9 @@ MNC Initiative is an independent community research project. It is not affiliate
 - [LICENSE.zh-CN.md](LICENSE.zh-CN.md) — Chinese license summary
 - [CONTRIBUTION_POLICY.md](CONTRIBUTION_POLICY.md) — No-CLA and contributor rights
 - [AI_CONTRIBUTION_POLICY.md](AI_CONTRIBUTION_POLICY.md) — AI-assisted contributions
+- [CONTRIBUTION_POLICY.md](CONTRIBUTION_POLICY.md) — No-CLA and contributor rights
+- [docs/templates/EXPERIMENT_REPORT_TEMPLATE.md](docs/templates/EXPERIMENT_REPORT_TEMPLATE.md) — experiment report template
+- [docs/templates/RESEARCH_PROPOSAL_TEMPLATE.md](docs/templates/RESEARCH_PROPOSAL_TEMPLATE.md) — research proposal template
 - [DCO](DCO) — official DCO 1.1 text for future DCO-enabled software repositories
 
 ## Repository map
