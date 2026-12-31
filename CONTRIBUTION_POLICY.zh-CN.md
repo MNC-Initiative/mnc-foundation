@@ -1,5 +1,7 @@
 # 贡献政策
 
+[English](CONTRIBUTION_POLICY.md) · **简体中文**
+
 **政策状态：** 本政策适用于 MNC Foundation 仓库，并接受后续审查。
 
 ## 1. 不要求 CLA
