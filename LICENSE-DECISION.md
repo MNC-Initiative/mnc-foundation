@@ -1,5 +1,7 @@
 # Licensing Policy — Adopted for the Foundation Repository
 
+[English](LICENSE-DECISION.md) · [简体中文](LICENSE-DECISION.zh-CN.md)
+
 **Status:** Policy adopted for original material in this repository. This is a licensing notice and policy summary, not legal advice.
 
 ## 1. Documentation license
