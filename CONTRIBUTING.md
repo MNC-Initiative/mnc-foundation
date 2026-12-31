@@ -1,8 +1,16 @@
 # Contributing to MNC Initiative
 
-Thank you for your interest in contributing.
+Thank you for your interest in contributing. MNC welcomes builders, redstone engineers, programmers, researchers, technical Minecraft players, educators, and newcomers.
 
-MNC welcomes builders, redstone engineers, programmers, researchers, technical Minecraft players, educators, and curious newcomers.
+## Contribution principles
+
+- **No CLA:** MNC does not require a Contributor License Agreement or copyright assignment for ordinary contributions.
+- **Contributor retains copyright:** you keep ownership of your original contribution. By submitting it, you offer it under the license stated for the destination repository or artifact.
+- **Current repository:** original documentation in mnc-foundation is licensed under CC BY-SA 4.0, subject to the exclusions in LICENSE.
+- **Future software repositories:** each repository will state its own software license. The current proposal is Apache-2.0 for original software. Code repositories may require the unmodified DCO 1.1 sign-off.
+- **No automatic relicensing:** MNC will not relicense a contributor's work under different terms without that contributor's permission.
+- **Third-party material:** identify its creator, source, and license. Do not submit material you lack permission to redistribute.
+- **AI assistance:** AI tools are allowed. Contributors remain responsible for accuracy, provenance, licensing, and review. See AI_CONTRIBUTION_POLICY.md.
 
 ## Ways to contribute
 
@@ -19,8 +27,8 @@ MNC welcomes builders, redstone engineers, programmers, researchers, technical M
 Please include, where relevant:
 
 - the question or problem;
-- Minecraft edition and version;
-- vanilla/modded/plugin/server environment;
+- Minecraft edition and exact version;
+- vanilla, modded, plugin, or server environment;
 - expected and observed behavior;
 - reproduction steps;
 - screenshots, logs, schematics, or code;
@@ -31,15 +39,22 @@ Please include, where relevant:
 1. Keep changes focused and explain their purpose.
 2. Link relevant Issues or research proposals.
 3. Credit original creators and cite sources.
-4. Do not include assets, builds, code, or data you do not have permission to redistribute.
-5. State the license or permissions for submitted artifacts where applicable.
-6. For performance claims, include the measurement method and environment.
-7. Expect technical review and requested revisions.
+4. Confirm that you have the right to submit the contribution under the destination repository's license.
+5. Identify third-party content and its license; exclude assets that cannot be redistributed.
+6. Disclose material AI-generated or AI-assisted content as described in the AI policy.
+7. For performance claims, include the measurement method and environment.
+8. Expect technical review and requested revisions.
+
+For this documentation repository, a PR declaration is used; DCO sign-off is not currently required. Future software repositories may require DCO 1.1 sign-off on every commit.
 
 ## Research claims
 
-Use precise language. Distinguish proposals, software simulations, in-game tests, vanilla verification, modded verification, and independent replication. Do not claim a result is novel or a world record without a documented prior-art review.
+Distinguish proposals, software simulations, in-game tests, vanilla verification, modded verification, and independent replication. Do not claim novelty or a world record without a documented prior-art review.
+
+## Attribution and authorship
+
+See AUTHORSHIP.md. Membership, organizational titles, or general supervision do not automatically confer authorship. Credit should reflect actual contributions.
 
 ## Respectful collaboration
 
-Follow the [Code of Conduct](CODE_OF_CONDUCT.md). Disagreement about technical ideas is welcome; harassment and personal attacks are not.
+Follow the Code of Conduct. Disagreement about technical ideas is welcome; harassment and personal attacks are not.
