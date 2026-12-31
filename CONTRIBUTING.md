@@ -4,6 +4,9 @@ Thank you for your interest in contributing. MNC welcomes builders, redstone eng
 
 ## Contribution principles
 
+See [CONTRIBUTION_POLICY.md](CONTRIBUTION_POLICY.md) for the formal No-CLA, licensing, and contributor-rights policy, and [AI_CONTRIBUTION_POLICY.md](AI_CONTRIBUTION_POLICY.md) for AI-assisted work.
+
+
 - **No CLA:** MNC does not require a Contributor License Agreement or copyright assignment for ordinary contributions.
 - **Contributor retains copyright:** you keep ownership of your original contribution. By submitting it, you offer it under the license stated for the destination repository or artifact.
 - **Current repository:** original documentation in mnc-foundation is licensed under CC BY-SA 4.0, subject to the exclusions in LICENSE.
