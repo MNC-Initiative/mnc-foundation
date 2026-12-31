@@ -4,7 +4,7 @@
 
 ## 1. Documentation license
 
-Unless a file or section states otherwise, original documentation and text in this repository are licensed under the **Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)**.
+Unless a file or section states otherwise, each rights holder licenses the original documentation and text they contribute to this repository under the **Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)**, to the extent they hold rights they can license. This does not transfer copyright to MNC.
 
 - Human-readable summary: https://creativecommons.org/licenses/by-sa/4.0/
 - Legal code: https://creativecommons.org/licenses/by-sa/4.0/legalcode
@@ -32,13 +32,14 @@ The CC BY-SA notice does not apply to:
 - third-party works quoted, linked, or referenced in this repository;
 - Minecraft game files, textures, sounds, assets, trademarks, or other Mojang/Microsoft material;
 - contributions explicitly marked with another license;
+- the DCO file, which is reproduced under its own terms;
 - material that the repository contributors do not have the right to license.
 
 Third-party material remains subject to its original license or applicable legal exceptions.
 
 ## 5. No CLA and contributor ownership
 
-MNC does not require a CLA or copyright assignment for ordinary contributions. Contributors retain copyright in their original work and submit contributions under the license identified for the destination repository or artifact.
+MNC does not require a CLA or copyright assignment for ordinary contributions. Each contributor retains copyright in their original work and licenses only the rights they hold under the license identified for the destination repository or artifact. The organization does not claim blanket ownership of contributions.
 
 MNC will not relicense an individual's contribution under different terms without permission from the relevant rights holder.
 
