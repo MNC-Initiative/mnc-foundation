@@ -80,6 +80,7 @@ MNC Initiative is an independent community research project. It is not affiliate
 - [CONTRIBUTING.md](CONTRIBUTING.md) — how to participate
 - [AUTHORSHIP.md](AUTHORSHIP.md) — attribution and authorship principles
 - [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md) — community expectations
+- [LICENSE-DECISION.md](LICENSE-DECISION.md) — licensing decisions
 
 ---
 
